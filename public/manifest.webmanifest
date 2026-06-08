@@ -1,0 +1,17 @@
+{
+  "name": "Mein Wald",
+  "short_name": "Wald",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1eee6",
+  "theme_color": "#2f4f35",
+  "icons": [
+    {
+      "src": "/icons/wald.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
